@@ -1,0 +1,35 @@
+.button {
+  padding: 18px;
+  font-size: 20px;
+  font-weight: 500;
+  border: 2px solid #dcdcdc;
+  background: #f7f7f7;
+  margin: 6px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.button:hover {
+  background: #ececec;
+  transform: scale(1.05);
+}
+
+.button.operator {
+  background: #ffe0b2;
+  border-color: #ffb74d;
+}
+
+.button.operator:hover {
+  background: #ffcc80;
+}
+
+.button.equal {
+  background: #c8e6c9;
+  border-color: #81c784;
+}
+
+.button.equal:hover {
+  background: #a5d6a7;
+}
